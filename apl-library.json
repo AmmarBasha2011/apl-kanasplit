@@ -1,20 +1,20 @@
 {
-  "name": "kanasplit",
-  "package": "kanasplit",
-  "version": "1.0.0",
-  "title": "مكتبة kanasplit — مكتبة kanasplit للغة APL للغة APL",
-  "description": "مكتبة kanasplit للغة APL. كلمات عربية للغة APL تلف حزمة kanasplit.",
-  "entry": "kanasplit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kanasplit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kanasplit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kanasplit"
+ "name": "kanasplit",
+ "package": "kanasplit",
+ "version": "1.0.0",
+ "title": "مكتبة kanasplit للغة APL",
+ "description": "مكتبة kanasplit للغة APL. كلمات عربية للغة APL تلف حزمة kanasplit.",
+ "entry": "kanasplit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kanasplit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kanasplit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kanasplit"
 }
